@@ -6,7 +6,24 @@ permissions:
   contents: read
 jobs:
   cross-repo:
-    uses: ManageIQ/manageiq-cross_repo/.github/workflows/manageiq_cross_repo.yaml@v2.5.0
+    uses: ManageIQ/manageiq-cross_repo/.github/workflows/manageiq_cross_repo.yaml@master
     with:
-      test-repos: '["ManageIQ/manageiq@master"]'
-      repos: ManageIQ/manageiq@master
+      test-repos: '["ManageIQ/manageiq#24118", "ManageIQ/manageiq-api@tal", "ManageIQ/manageiq-automation_engine@tal",
+        "ManageIQ/manageiq-consumption@tal", "ManageIQ/manageiq-content@tal", "ManageIQ/manageiq-decorators@tal",
+        "ManageIQ/manageiq-gems-pending@tal", "ManageIQ/manageiq-providers-amazon@tal", "ManageIQ/manageiq-providers-ansible_tower@tal",
+        "ManageIQ/manageiq-providers-autosde@tal", "ManageIQ/manageiq-providers-awx@tal",
+        "ManageIQ/manageiq-providers-azure@tal", "ManageIQ/manageiq-providers-azure_stack@tal",
+        "ManageIQ/manageiq-providers-cisco_intersight@tal", "ManageIQ/manageiq-providers-embedded_terraform@tal",
+        "ManageIQ/manageiq-providers-foreman@tal", "ManageIQ/manageiq-providers-google@tal",
+        "ManageIQ/manageiq-providers-ibm_cic@tal", "ManageIQ/manageiq-providers-ibm_cloud@tal",
+        "ManageIQ/manageiq-providers-ibm_power_hmc@tal", "ManageIQ/manageiq-providers-ibm_power_vc@tal",
+        "ManageIQ/manageiq-providers-ibm_terraform@tal", "ManageIQ/manageiq-providers-kubernetes@tal",
+        "ManageIQ/manageiq-providers-kubevirt@tal", "ManageIQ/manageiq-providers-lenovo@tal",
+        "ManageIQ/manageiq-providers-nsxt@tal", "ManageIQ/manageiq-providers-nutanix@tal",
+        "ManageIQ/manageiq-providers-openshift@tal", "ManageIQ/manageiq-providers-openstack@tal",
+        "ManageIQ/manageiq-providers-oracle_cloud@tal", "ManageIQ/manageiq-providers-ovirt@tal",
+        "ManageIQ/manageiq-providers-proxmox@tal", "ManageIQ/manageiq-providers-red_hat_virtualization@tal",
+        "ManageIQ/manageiq-providers-redfish@tal", "ManageIQ/manageiq-providers-terraform_enterprise@tal",
+        "ManageIQ/manageiq-providers-vmware@tal", "ManageIQ/manageiq-providers-workflows@tal",
+        "ManageIQ/manageiq-schema@tal", "ManageIQ/manageiq-ui-classic@tal", "ManageIQ/manageiq-ui-service@tal"]'
+      repos: ManageIQ/manageiq#24118
