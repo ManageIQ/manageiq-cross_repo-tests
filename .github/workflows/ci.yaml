@@ -6,7 +6,14 @@ permissions:
   contents: read
 jobs:
   cross-repo:
+    strategy:
+      fail-fast: false
+      matrix:
+        test-suite:
+        - spec:jest
+
     uses: ManageIQ/manageiq-cross_repo/.github/workflows/manageiq_cross_repo.yaml@v2.5.0
     with:
-      test-repos: '["ManageIQ/manageiq@master"]'
-      repos: ManageIQ/manageiq@master
+      test-repos: '["ManageIQ/manageiq-ui-classic#10445"]'
+      repos: ManageIQ/manageiq-providers-redfish#253, ManageIQ/manageiq-providers-cisco_intersight#160, ManageIQ/manageiq-providers-lenovo#467, ManageIQ/manageiq-providers-ibm_power_vc#170, ManageIQ/manageiq-providers-ibm_cloud#607
+      test-suite: ${{ matrix.test-suite }}
